@@ -9,7 +9,7 @@
 cellType = "mono"
 
 # Define a named vector for clusters ("standardized")
-cluster_renames <- c("1" = "Classical monocyte", "2" = "Classical monocyte_T cell_B cell_cytotoxic triplet", "3"="Classical monocyte", "4" = "Non-classical monocyte", "5" = "Non-classical monocyte_T cell_cytotoxic doublet", "6" = "Classical monocyte_T cell_cytotoxic doublet", "7" = "Non-classical monocyte_T cell_doublet", "8" = "Intermediate monocyte", "9" = "Pro-inflammatory cell", "10" = "Classical monocyte_B cell_doublet" )
+cluster_renames <- c("1" = "Classical monocyte", "2" = "Non-classical monocyte_T cell_B cell_cytotoxic triplet", "3"="Classical monocyte", "4" = "Non-classical monocyte", "5" = "Non-classical monocyte_T cell_cytotoxic doublet", "6" = "Classical monocyte_T cell_cytotoxic doublet", "7" = "Non-classical monocyte_T cell_doublet", "8" = "Intermediate monocyte", "9" = "Pro-inflammatory cell", "10" = "Classical monocyte_B cell_doublet" )
 
 
 cluster_renames_paper <- c("1" = "Classical monocyte", "2" = "Classical monocyte_2", "3"="Classical monocyte", "4" = "Non-classical monocyte", "5" = "Non-classical monocyte_2", "6" = "Classical monocyte_3", "7" = "Non-classical monocyte_3", "8" = "Intermediate monocyte", "9" = "Pro-inflammatory cell", "10" = "Classical monocyte_4" )
